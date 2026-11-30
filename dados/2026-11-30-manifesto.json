@@ -1,0 +1,67 @@
+{
+  "updatedAt": "2026-11-30",
+  "sources": [
+    {
+      "file": "MapaDeTurmasEscolarizacao (6).xlsx",
+      "rows": 6048
+    },
+    {
+      "file": "MapaDeTurmasAlternativa (4).xlsx",
+      "rows": 852
+    }
+  ],
+  "zeroRows": {
+    "escolarizacao": 54,
+    "jornada": 7
+  },
+  "includedAlternative": "Somente etapa JORNADA AMPLIADA. Demais registros não somados à Escolarização nem ao tempo integral.",
+  "historyCorrection": {
+    "date": "2026-02-19",
+    "originalTotal": 24918,
+    "revisedTotal": 24218,
+    "note": "Ajustado em 30/11/2026 pela soma EF1 + EF2 + EM; original 24.918. Arquivo histórico original não reconferido."
+  },
+  "counts": {
+    "network": {
+      "estudantes": 123703,
+      "capacidade": 183113,
+      "escolas": 483,
+      "integralEstudantes": 23982,
+      "integralCapacidade": 36005,
+      "integralEscolas": 120,
+      "integralTurmas": 984,
+      "turmas": 5308,
+      "multisseriadas": 476,
+      "integralMultisseriadas": 4
+    },
+    "snapshot": {
+      "ef1T": 4,
+      "ef1E": 105,
+      "ef2T": 522,
+      "ef2E": 12902,
+      "eptT": 141,
+      "eptE": 3266,
+      "emT": 458,
+      "emE": 10975,
+      "totalT": 984,
+      "totalE": 23982,
+      "multisseriadas": 4,
+      "registros": 989
+    },
+    "jornada": {
+      "estudantes": 7582,
+      "capacidade": 8887,
+      "escolas": 171,
+      "turmas": 351
+    }
+  },
+  "limitations": [
+    "Matrículas não identificam pessoas únicas.",
+    "Capacidade somada por linha conforme o SGE; requer confirmação para multisseriadas.",
+    "Histórico anterior não recalculado por turma distinta."
+  ],
+  "files": [
+    "2026-11-30-escolarizacao.csv",
+    "2026-11-30-alternativa.csv"
+  ]
+}
